@@ -1,0 +1,16 @@
+﻿Feature,Status,File
+Dark/Light mode toggle,✅,`js/darkmode.js`
+Live search with keyboard nav,✅,`js/search.js`
+Scroll reveal animations,✅,`js/animation.js` + CSS
+Animated counters,✅,`js/animation.js`
+Sticky navbar with blur,✅,`css/style.css`
+Mobile responsive nav,✅,`css/style.css` + `js/app.js`
+Toast notifications,✅,`js/app.js`
+Copy to clipboard utility,✅,`js/app.js`
+Ripple button effects,✅,`js/app.js`
+FAQ accordion,✅,Inline in `index.html`
+Category filtering,✅,Inline in `tools.html`
+SEO meta tags + Open Graph,✅,All HTML files
+Structured data (JSON-LD),✅,`index.html`
+Print styles,✅,`css/responsive.css`
+Reduced motion support,✅,`css/style.css`
